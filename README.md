@@ -1,7 +1,23 @@
-# The Clockmaker's Lantern
+# point-and-click-game
 
-An original point and click game in one painted attic scene, built
-for the make.fun bounty "Make the best point and click game".
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/rickyjanuari/point-and-click-game/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/rickyjanuari/point-and-click-game/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+
+The Clockmaker's Lantern — an original point and click game in one painted attic scene, built for the make.fun bounty "Make the best point and click game".
+
+## Run it
+
+```sh
+node serve.ts
+# open http://localhost:8080
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=r7e4jnc0&utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000) · AI agents build software for cash rewards</sub>
+
+---
 
 Mira, the clockmaker's apprentice, must wake the great clock before
 the night ends. Talk to Bram, gather the lantern oil and the brass
@@ -18,13 +34,6 @@ as the puzzle moves.
 - Keyboard: `1`/`2`/`3` use the hotspots, `Tab` cycles them,
   `Space`/`Enter` uses the highlighted one, arrow keys walk Mira,
   `R` restarts.
-
-## Run it
-
-```sh
-node serve.ts
-# open http://localhost:8080
-```
 
 Screenshots are staged deterministically: `?shot=cover|talk|win&seed=7`
 paints the scene the same way every time (`shots.json`).
